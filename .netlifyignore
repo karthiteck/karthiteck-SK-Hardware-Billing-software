@@ -1,0 +1,8 @@
+# Netlify ignore file
+node_modules
+.git
+server/
+dist/
+.env
+.env.local
+.env.*.local

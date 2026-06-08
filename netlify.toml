@@ -1,0 +1,17 @@
+# Netlify Configuration
+
+[build]
+  command = "cd client && npm run build"
+  publish = "client/dist"
+
+[context.production]
+  command = "cd client && npm run build"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Environment variables (optional - add your backend API URL)
+# [context.production.environment]
+#   VITE_API_URL = "https://your-backend-url.com"
